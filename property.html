@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>PropVault — Premium Property Management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="property.css">
+</head>
+<body>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#why" onclick="closeMobile()">Why Us</a>
+  <a href="#properties" onclick="closeMobile()">Properties</a>
+  <a href="#pricing" onclick="closeMobile()">Pricing</a>
+  <a href="#faq" onclick="closeMobile()">FAQ</a>
+  <a href="#finalcta" class="btn btn-gold" onclick="closeMobile()" style="margin-top:1rem">Get Started</a>
+</div>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#">Prop<span>Vault</span></a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#properties">Properties</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-cta-wrap">
+      <a href="#finalcta" class="nav-cta">Get Started</a>
+    </div>
+    <div class="nav-hamburger" onclick="toggleMobile()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-gradient"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        <span>Trusted by 1,400+ Property Owners</span>
+      </div>
+      <h1 class="hero-title">
+        Your property.<br><em>Managed perfectly.</em><br>Income maximised.
+      </h1>
+      <p class="hero-sub">
+        We handle everything — from tenant screening to rent collection — so you collect your returns without lifting a finger. Passive income, truly passive.
+      </p>
+      <div class="hero-btns">
+        <a href="#finalcta" class="btn btn-gold">Start Managing for Free →</a>
+        <a href="#howitworks" class="btn btn-outline">See How It Works</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-floating-card">
+    <div class="hfc-label">Avg. Monthly Return</div>
+    <div class="hfc-value">+32%</div>
+    <div class="hfc-sub">Above unmanaged average</div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<section id="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <span class="stat-icon">🏢</span>
+        <span class="stat-num" data-target="2400">0</span>
+        <span class="stat-label">Properties Managed</span>
+      </div>
+      <div class="stat-item reveal reveal-delay-1">
+        <span class="stat-icon">👤</span>
+        <span class="stat-num" data-target="1400">0</span>
+        <span class="stat-label">Happy Clients</span>
+      </div>
+      <div class="stat-item reveal reveal-delay-2">
+        <span class="stat-icon">⭐</span>
+        <span class="stat-num" data-target="98" data-suffix="%">0</span>
+        <span class="stat-label">Satisfaction Rate</span>
+      </div>
+      <div class="stat-item reveal reveal-delay-3">
+        <span class="stat-icon">💰</span>
+        <span class="stat-num" data-target="12" data-prefix="₦" data-suffix="B+">0</span>
+        <span class="stat-label">Rent Collected</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="services-header reveal">
+      <div class="tag">What We Do</div>
+      <h2 class="section-title">Everything your property needs,<br><em>done for you.</em></h2>
+      <p class="section-sub">From marketing vacancies to handling midnight maintenance calls — our team is your full-service property department.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="svc-icon-wrap">🏠</div>
+        <h3>Full Property Management</h3>
+        <p>End-to-end oversight of your residential or commercial property. We handle operations, compliance, reporting, and everything in between — you just receive your returns.</p>
+        <a href="#" class="svc-link">Learn more →</a>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="svc-icon-wrap">🔍</div>
+        <h3>Tenant Sourcing & Vetting</h3>
+        <p>We market your property across 12+ platforms and rigorously screen every applicant — credit checks, employment verification, and reference calls — so only quality tenants move in.</p>
+        <a href="#" class="svc-link">Learn more →</a>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="svc-icon-wrap">💳</div>
+        <h3>Automated Rent Collection</h3>
+        <p>Rent arrives in your account on time, every month. Our automated system sends reminders, processes payments, and escalates late payers — zero stress on your end.</p>
+        <a href="#" class="svc-link">Learn more →</a>
+      </div>
+      <div class="service-card reveal reveal-delay-3">
+        <div class="svc-icon-wrap">🔧</div>
+        <h3>Maintenance & Repairs</h3>
+        <p>24/7 emergency response and proactive maintenance scheduling. We work with a vetted network of tradespeople to resolve issues fast, at competitive rates.</p>
+        <a href="#" class="svc-link">Learn more →</a>
+      </div>
+      <div class="service-card reveal">
+        <div class="svc-icon-wrap">📊</div>
+        <h3>Financial Reporting</h3>
+        <p>Monthly statements, annual summaries, and real-time dashboards give you total visibility over income, expenses, and net returns — accessible from any device, anytime.</p>
+        <a href="#" class="svc-link">Learn more →</a>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="svc-icon-wrap">⚖️</div>
+        <h3>Legal & Compliance</h3>
+        <p>Stay protected. We draft tenancy agreements, manage renewals, handle evictions lawfully, and keep your property compliant with all current regulations.</p>
+        <a href="#" class="svc-link">Learn more →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="container">
+    <div class="why-grid">
+      <div class="why-img-stack reveal">
+        <img class="why-img-main" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=700&auto=format&fit=crop&q=80" alt="Modern building" />
+        <img class="why-img-secondary" src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=500&auto=format&fit=crop&q=80" alt="Professional office" />
+        <div class="why-badge">
+          <span class="why-badge-num">12+</span>
+          <span class="why-badge-txt">Years Experience</span>
+        </div>
+      </div>
+      <div class="why-content reveal reveal-delay-2">
+        <div class="tag">Why PropVault</div>
+        <h2 class="section-title">Not just managed —<br><em>optimised.</em></h2>
+        <p class="why-desc">Most property managers just collect rent. We actively grow your asset's performance using data, technology, and genuine care for your investment.</p>
+        <div class="why-points">
+          <div class="why-point">
+            <div class="wp-icon">⚡</div>
+            <div class="wp-text">
+              <h4>48-Hour Tenancy Guarantee</h4>
+              <p>We fill vacancies fast. Average time-to-tenant is 48 hours. Less void, more income.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="wp-icon">📱</div>
+            <div class="wp-text">
+              <h4>Real-Time Owner Dashboard</h4>
+              <p>See every transaction, maintenance request, and tenant update in one live portal.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="wp-icon">🛡️</div>
+            <div class="wp-text">
+              <h4>Rent Guarantee Protection</h4>
+              <p>Even when tenants miss payments, you still get paid. Our rent guarantee covers up to 12 months.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="wp-icon">💎</div>
+            <div class="wp-text">
+              <h4>No Hidden Fees. Ever.</h4>
+              <p>Clear, flat-rate pricing. What you see is what you pay. No nasty surprises at month end.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="wp-icon">🌍</div>
+            <div class="wp-text">
+              <h4>Multi-City Coverage</h4>
+              <p>Managing properties across Lagos, Abuja, Port Harcourt and growing — one team, everywhere.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="howitworks">
+  <div class="container">
+    <div class="hiw-header reveal">
+      <div class="tag">The Process</div>
+      <h2 class="section-title">Up and running in<br><em>4 simple steps.</em></h2>
+      <p class="section-sub" style="margin:0 auto">From your first call to your first rental payment — we make onboarding seamless and entirely handled for you.</p>
+    </div>
+    <div class="steps-wrapper">
+      <div class="steps-timeline">
+        <div class="step reveal">
+          <div class="step-left">
+            <div class="step-num">1</div>
+            <div class="step-connector"></div>
+          </div>
+          <div class="step-content">
+            <span class="step-tag">Free Consultation</span>
+            <h3>Tell Us About Your Property</h3>
+            <p>Book a free 30-minute call with one of our property advisors. We'll assess your property, discuss your goals, and recommend the right management plan — with no pressure to commit.</p>
+          </div>
+        </div>
+        <div class="step reveal reveal-delay-1">
+          <div class="step-left">
+            <div class="step-num">2</div>
+            <div class="step-connector"></div>
+          </div>
+          <div class="step-content">
+            <span class="step-tag">Onboarding & Setup</span>
+            <h3>We Prepare Your Property</h3>
+            <p>Our team conducts a property inspection, professional photography, and compliance check. We create a compelling listing and market your property across all major platforms within 24 hours.</p>
+          </div>
+        </div>
+        <div class="step reveal reveal-delay-2">
+          <div class="step-left">
+            <div class="step-num">3</div>
+            <div class="step-connector"></div>
+          </div>
+          <div class="step-content">
+            <span class="step-tag">Tenant Placement</span>
+            <h3>We Find the Right Tenant</h3>
+            <p>We screen all applicants thoroughly — credit history, employment, references — and present you with vetted candidates. You approve, we handle contracts, key handover, and move-in.</p>
+          </div>
+        </div>
+        <div class="step reveal reveal-delay-3">
+          <div class="step-left">
+            <div class="step-num">4</div>
+            <div class="step-connector"></div>
+          </div>
+          <div class="step-content">
+            <span class="step-tag">Ongoing Management</span>
+            <h3>Sit Back &amp; Collect Income</h3>
+            <p>From this point on, we manage everything. Rent lands in your account monthly. You get transparent reports. Your property is maintained. You remain completely hands-free.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="properties">
+  <div class="container">
+    <div class="prop-header reveal">
+      <div>
+        <div class="tag">Featured Listings</div>
+        <h2 class="section-title" style="margin-bottom:0">Premium properties <em>available now.</em></h2>
+      </div>
+      <div class="prop-filters">
+        <button class="pf-btn active" onclick="filterProp('all',this)">All</button>
+        <button class="pf-btn" onclick="filterProp('sale',this)">For Sale</button>
+        <button class="pf-btn" onclick="filterProp('rent',this)">For Rent</button>
+        <button class="pf-btn" onclick="filterProp('managed',this)">Managed</button>
+      </div>
+    </div>
+    <div class="prop-grid" id="propGrid">
+      <div class="prop-card reveal" data-type="rent">
+        <div class="prop-img-wrap">
+          <img class="prop-img" src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&auto=format&fit=crop&q=80" alt="Luxury apartment" />
+          <span class="prop-badge badge-rent">For Rent</span>
+        </div>
+        <div class="prop-body">
+          <div class="prop-type">Luxury Apartment</div>
+          <div class="prop-name">Skyline Residences, Unit 14A</div>
+          <div class="prop-loc">📍 Ikoyi, Lagos</div>
+          <div class="prop-bottom">
+            <div class="prop-price">₦7.5M<small style="font-size:.7rem;color:var(--text-muted)">/yr</small></div>
+            <div class="prop-features">
+              <span class="prop-feature">🛏 3</span>
+              <span class="prop-feature">🚿 3</span>
+              <span class="prop-feature">📐 185m²</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="prop-card reveal reveal-delay-1" data-type="sale">
+        <div class="prop-img-wrap">
+          <img class="prop-img" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&auto=format&fit=crop&q=80" alt="Detached villa" />
+          <span class="prop-badge badge-sale">For Sale</span>
+        </div>
+        <div class="prop-body">
+          <div class="prop-type">Detached Villa</div>
+          <div class="prop-name">The Grove Estate, Block C</div>
+          <div class="prop-loc">📍 Lekki Phase 2, Lagos</div>
+          <div class="prop-bottom">
+            <div class="prop-price">₦320M</div>
+            <div class="prop-features">
+              <span class="prop-feature">🛏 5</span>
+              <span class="prop-feature">🚿 6</span>
+              <span class="prop-feature">📐 580m²</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="prop-card reveal reveal-delay-2" data-type="managed">
+        <div class="prop-img-wrap">
+          <img class="prop-img" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&auto=format&fit=crop&q=80" alt="Office block" />
+          <span class="prop-badge badge-managed">Managed</span>
+        </div>
+        <div class="prop-body">
+          <div class="prop-type">Commercial Office</div>
+          <div class="prop-name">Pinnacle Tower, 6th Floor</div>
+          <div class="prop-loc">📍 Victoria Island, Lagos</div>
+          <div class="prop-bottom">
+            <div class="prop-price">₦18M<small style="font-size:.7rem;color:var(--text-muted)">/yr</small></div>
+            <div class="prop-features">
+              <span class="prop-feature">🪑 Open Plan</span>
+              <span class="prop-feature">📐 420m²</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="prop-card reveal" data-type="rent">
+        <div class="prop-img-wrap">
+          <img class="prop-img" src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&auto=format&fit=crop&q=80" alt="Modern home" />
+          <span class="prop-badge badge-rent">For Rent</span>
+        </div>
+        <div class="prop-body">
+          <div class="prop-type">Semi-Detached</div>
+          <div class="prop-name">Heritage Court, House 7</div>
+          <div class="prop-loc">📍 Maitama, Abuja</div>
+          <div class="prop-bottom">
+            <div class="prop-price">₦5.2M<small style="font-size:.7rem;color:var(--text-muted)">/yr</small></div>
+            <div class="prop-features">
+              <span class="prop-feature">🛏 4</span>
+              <span class="prop-feature">🚿 4</span>
+              <span class="prop-feature">📐 290m²</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="prop-card reveal reveal-delay-1" data-type="sale">
+        <div class="prop-img-wrap">
+          <img class="prop-img" src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&auto=format&fit=crop&q=80" alt="Terrace home" />
+          <span class="prop-badge badge-sale">For Sale</span>
+        </div>
+        <div class="prop-body">
+          <div class="prop-type">Terrace Duplex</div>
+          <div class="prop-name">Prestige Gardens, No. 12</div>
+          <div class="prop-loc">📍 Wuse 2, Abuja</div>
+          <div class="prop-bottom">
+            <div class="prop-price">₦85M</div>
+            <div class="prop-features">
+              <span class="prop-feature">🛏 4</span>
+              <span class="prop-feature">🚿 5</span>
+              <span class="prop-feature">📐 310m²</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="prop-card reveal reveal-delay-2" data-type="managed">
+        <div class="prop-img-wrap">
+          <img class="prop-img" src="https://images.unsplash.com/photo-1555636222-cae831e670b3?w=600&auto=format&fit=crop&q=80" alt="Retail complex" />
+          <span class="prop-badge badge-managed">Managed</span>
+        </div>
+        <div class="prop-body">
+          <div class="prop-type">Retail Complex</div>
+          <div class="prop-name">Centrepoint Mall, Wing B</div>
+          <div class="prop-loc">📍 Port Harcourt</div>
+          <div class="prop-bottom">
+            <div class="prop-price">₦24M<small style="font-size:.7rem;color:var(--text-muted)">/yr</small></div>
+            <div class="prop-features">
+              <span class="prop-feature">🏪 10 Units</span>
+              <span class="prop-feature">📐 860m²</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:3rem">
+      <a href="#" class="btn btn-outline-navy">View All Listings →</a>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <div class="container">
+    <div class="testi-header reveal">
+      <div class="tag" style="justify-content:center">Client Stories</div>
+      <h2 class="section-title">Real owners. <em>Real results.</em></h2>
+      <p class="section-sub">Don't take our word for it — here's what our clients say about working with PropVault.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testi-quote">"I used to dread my phone ringing — it was always a tenant complaint. Since moving to PropVault, I haven't had a single call. The income dashboard shows me everything, and rent is always in my account on the 1st."</p>
+        <div class="testi-footer">
+          <div class="testi-avatar">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80" alt="Adebayo O.">
+          </div>
+          <div>
+            <div class="testi-name">Adebayo Okonkwo</div>
+            <div class="testi-role">Investor — 6 Properties</div>
+            <div class="testi-verified">✓ Verified Client</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-delay-1">
+        <div class="testi-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testi-quote">"As an overseas investor, managing a Lagos property felt impossible. PropVault made it completely stress-free. They handle everything — even sent me photos of the maintenance work. Absolutely professional."</p>
+        <div class="testi-footer">
+          <div class="testi-avatar">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&auto=format&fit=crop&q=80" alt="Ngozi A.">
+          </div>
+          <div>
+            <div class="testi-name">Ngozi Adesanya</div>
+            <div class="testi-role">Diaspora Investor — London</div>
+            <div class="testi-verified">✓ Verified Client</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-delay-2">
+        <div class="testi-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testi-quote">"Their rent guarantee saved me during a difficult period with a problem tenant. The issue was resolved professionally without court stress. I wish I'd found PropVault years earlier."</p>
+        <div class="testi-footer">
+          <div class="testi-avatar">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&auto=format&fit=crop&q=80" alt="Emeka C.">
+          </div>
+          <div>
+            <div class="testi-name">Emeka Chibueze</div>
+            <div class="testi-role">Landlord — 2 Properties</div>
+            <div class="testi-verified">✓ Verified Client</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="midcta">
+  <div class="container">
+    <div class="midcta-inner reveal">
+      <div class="tag" style="justify-content:center">Limited Availability</div>
+      <h2>Ready to turn your property<br>into <em>effortless income?</em></h2>
+      <p>We're currently onboarding new clients in Lagos, Abuja, and Port Harcourt. Book your free consultation today before spaces fill up.</p>
+      <div class="midcta-btns">
+        <a href="#finalcta" class="btn btn-gold">Book Free Consultation →</a>
+        <a href="tel:+2348000000000" class="btn btn-outline">📞 Call Us Now</a>
+      </div>
+      <p class="midcta-note">No commitment required · Free property assessment · Results in 48 hours</p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="container">
+    <div class="pricing-header reveal">
+      <div class="tag">Transparent Pricing</div>
+      <h2 class="section-title">Simple plans. <em>No hidden fees.</em></h2>
+      <p class="section-sub" style="margin:0 auto">Choose the plan that matches your portfolio. All plans include a free 30-day trial.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="plan-card reveal">
+        <div class="plan-name">Starter</div>
+        <div class="plan-price">8<sup style="font-size:1.2rem">%</sup></div>
+        <div class="plan-period">of monthly rent collected</div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li><span class="plan-check">✓</span>Up to 2 properties</li>
+          <li><span class="plan-check">✓</span>Tenant sourcing & vetting</li>
+          <li><span class="plan-check">✓</span>Automated rent collection</li>
+          <li><span class="plan-check">✓</span>Monthly reporting</li>
+          <li><span class="plan-check">✓</span>Email support</li>
+        </ul>
+        <button class="plan-cta plan-cta-light">Get Started Free</button>
+      </div>
+      <div class="plan-card featured reveal reveal-delay-1">
+        <div class="plan-popular">Most Popular</div>
+        <div class="plan-name">Professional</div>
+        <div class="plan-price">12<sup style="font-size:1.2rem;color:var(--gold-light)">%</sup></div>
+        <div class="plan-period">of monthly rent collected</div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li><span class="plan-check">✓</span>Up to 10 properties</li>
+          <li><span class="plan-check">✓</span>Everything in Starter</li>
+          <li><span class="plan-check">✓</span>Rent guarantee (6 months)</li>
+          <li><span class="plan-check">✓</span>Maintenance coordination</li>
+          <li><span class="plan-check">✓</span>Legal & compliance support</li>
+          <li><span class="plan-check">✓</span>Priority 24/7 support</li>
+          <li><span class="plan-check">✓</span>Live owner dashboard</li>
+        </ul>
+        <button class="plan-cta plan-cta-gold">Start Free Trial →</button>
+      </div>
+      <div class="plan-card reveal reveal-delay-2">
+        <div class="plan-name">Enterprise</div>
+        <div class="plan-price" style="font-size:2rem">Custom</div>
+        <div class="plan-period">tailored to your portfolio</div>
+        <div class="plan-divider"></div>
+        <ul class="plan-features">
+          <li><span class="plan-check">✓</span>Unlimited properties</li>
+          <li><span class="plan-check">✓</span>Everything in Professional</li>
+          <li><span class="plan-check">✓</span>Rent guarantee (12 months)</li>
+          <li><span class="plan-check">✓</span>Dedicated account manager</li>
+          <li><span class="plan-check">✓</span>Custom integrations</li>
+          <li><span class="plan-check">✓</span>Portfolio performance reviews</li>
+        </ul>
+        <button class="plan-cta plan-cta-light">Contact Sales</button>
+      </div>
+    </div>
+    <p class="plan-note">All plans include a <strong>30-day free trial</strong>. No credit card required to start.</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div style="text-align:center" class="reveal">
+      <div class="tag" style="justify-content:center">FAQ</div>
+      <h2 class="section-title">Questions? <em>Answered.</em></h2>
+      <p class="section-sub" style="margin:0 auto">Everything you need to know before getting started.</p>
+    </div>
+    <div class="faq-grid">
+      <div class="faq-item reveal" onclick="toggleFaq(this)">
+        <div class="faq-question">
+          <span class="faq-q-text">How quickly can you find a tenant for my property?</span>
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer"><p>Our average time-to-let is 48 hours for well-prepared properties. We immediately list across 12+ platforms including PropertyPro, Jiji, and direct social ads. We also maintain a waiting list of pre-vetted tenants actively looking for properties.</p></div>
+      </div>
+      <div class="faq-item reveal reveal-delay-1" onclick="toggleFaq(this)">
+        <div class="faq-question">
+          <span class="faq-q-text">What does the rent guarantee actually cover?</span>
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer"><p>Our rent guarantee means we pay your expected rent even if the tenant defaults or the property becomes vacant unexpectedly. Professional plan covers 6 months; Enterprise covers 12 months. Terms and conditions apply.</p></div>
+      </div>
+      <div class="faq-item reveal reveal-delay-2" onclick="toggleFaq(this)">
+        <div class="faq-question">
+          <span class="faq-q-text">Do I retain ownership and full control of my property?</span>
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer"><p>Absolutely. You remain the legal owner at all times. We are your appointed managing agent only. You can approve or reject any major decisions, view everything on your dashboard, and exit the agreement with 30 days notice.</p></div>
+      </div>
+      <div class="faq-item reveal" onclick="toggleFaq(this)">
+        <div class="faq-question">
+          <span class="faq-q-text">How are maintenance costs handled?</span>
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer"><p>Minor repairs up to ₦50,000 are handled immediately by our team and deducted from collected rent. Any costs above that threshold require your approval via the owner app. You see all quotes before we proceed.</p></div>
+      </div>
+      <div class="faq-item reveal reveal-delay-1" onclick="toggleFaq(this)">
+        <div class="faq-question">
+          <span class="faq-q-text">Can I manage multiple properties under one account?</span>
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer"><p>Yes. Our Professional and Enterprise plans are designed for multi-property portfolios. You get a single dashboard showing all properties, consolidated financial reports, and one dedicated account manager across all assets.</p></div>
+      </div>
+      <div class="faq-item reveal reveal-delay-2" onclick="toggleFaq(this)">
+        <div class="faq-question">
+          <span class="faq-q-text">What happens if I want to cancel my plan?</span>
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer"><p>You can cancel with 30 days written notice. We'll ensure a smooth handover — all documentation, keys, tenant details, and financial records are fully transferred back to you at no cost.</p></div>
+      </div>
+      <div class="faq-item reveal" onclick="toggleFaq(this)">
+        <div class="faq-question">
+          <span class="faq-q-text">Do you manage properties outside Lagos?</span>
+          <span class="faq-toggle">+</span>
+        </div>
+        <div class="faq-answer"><p>Yes — we currently have active operations in Lagos, Abuja, and Port Harcourt. We are expanding to Ibadan and Enugu in Q2 2025. Contact us to check availability in your specific area.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ⑪ FINAL CTA -->
+<section id="finalcta">
+  <div class="finalcta-inner">
+    <div class="finalcta-left">
+      <div class="tag">Start Today</div>
+      <h2>Let's make your<br>property work <em>harder.</em></h2>
+      <p>Enter your email to book a free, no-obligation consultation with one of our property advisors. We'll assess your property and show you exactly how much more it could earn.</p>
+      <div class="finalcta-form">
+        <input class="finalcta-input" type="email" placeholder="Enter your email address" id="ctaEmail"/>
+        <button class="btn btn-gold" onclick="handleCtaSubmit()">Book Free Call →</button>
+      </div>
+      <p class="finalcta-note">✓ No credit card &nbsp;&nbsp; ✓ Free assessment &nbsp;&nbsp; ✓ Results in 48hrs</p>
+    </div>
+    <div class="finalcta-right">
+      <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&auto=format&fit=crop&q=80" alt="Premium property" />
+      <div class="finalcta-right-overlay"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="footer-logo" href="#">Prop<span>Vault</span></a>
+        <p class="footer-about">Nigeria's leading property management platform. We help owners maximise income, eliminate stress, and build wealth through professional real estate management.</p>
+        <div class="footer-social">
+          <a class="social-btn" href="#" title="Instagram">📸</a>
+          <a class="social-btn" href="#" title="Twitter/X">𝕏</a>
+          <a class="social-btn" href="#" title="LinkedIn">💼</a>
+          <a class="social-btn" href="#" title="Facebook">f</a>
+          <a class="social-btn" href="#" title="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#">Property Management</a></li>
+          <li><a href="#">Tenant Sourcing</a></li>
+          <li><a href="#">Rent Collection</a></li>
+          <li><a href="#">Maintenance</a></li>
+          <li><a href="#">Legal & Compliance</a></li>
+          <li><a href="#">Financial Reporting</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Our Team</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-newsletter">
+        <h5>Newsletter</h5>
+        <p>Get monthly property market insights, investment tips, and PropVault updates.</p>
+        <div class="nl-form">
+          <input class="nl-input" type="email" placeholder="Your email" />
+          <button class="nl-btn">Join →</button>
+        </div>
+        <div style="margin-top:1.5rem">
+          <p style="font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:.6rem">Contact</p>
+          <p style="font-size:.83rem;color:rgba(255,255,255,.45);line-height:1.7">
+            📍 14 Adeola Odeku St, VI, Lagos<br>
+            📞 +234 (0) 800 000 0000<br>
+            ✉️ hello@propvault.ng
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 PropVault Property Management Ltd. All rights reserved. RC: 1234567</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="property.js"></script>
+</body>
+</html>
